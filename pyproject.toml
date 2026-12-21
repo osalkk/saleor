@@ -99,7 +99,7 @@ dev = [
     # workaround in saleor/core/models.py back to bound="PublishableModel".
     # The fix landed in https://github.com/typeddjango/django-stubs/commit/461fb9ba8d26667cb43cfb55827acdc6d4ed42ed
     "django-stubs[compatible-mypy]>=5.1.3,<6",
-    "fakeredis~=2.26",
+    "fakeredis~=2.41",
     "freezegun>=1,<2",
     "mypy-extensions>=1.1.0,<2",
     "openpyxl>=3.1.5,<4",
